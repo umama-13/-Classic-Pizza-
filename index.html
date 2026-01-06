@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Classic Pizza</title>
+
+<!-- Google Fonts -->
+<link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Navbar -->
+<nav class="navbar">
+  <div class="logo">
+    <img src="https://img.icons8.com/color/48/000000/pizza.png" alt="Pizza Logo">
+    Classic Pizza
+  </div>
+  <ul>
+    <li><a href="#">Home</a></li>
+    <li><a href="#about">About</a></li>
+    <li><a href="#menu">Menu</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+  <div class="hamburger" onclick="toggleMenu()">
+    <div></div>
+    <div></div>
+    <div></div>
+  </div>
+</nav>
+
+<!-- Hero Section -->
+<section class="hero">
+  <h1>Classic Pizza</h1>
+  <p>Taste the tradition. Fresh ingredients, irresistible flavors.</p>
+</section>
+
+<!-- About Section -->
+<div class="section-heading" id="about">
+  <h2>About Classic Pizza</h2>
+  <p>At Classic Pizza, we bring the freshest ingredients and most authentic flavors directly to your table. Every bite is a classic experience!</p>
+</div>
+
+<!-- Menu Sections -->
+<!-- Signature Flavours -->
+<div class="section-heading" id="menu">
+  <h2>🔥 Signature Flavours</h2>
+</div>
+<div class="menu-container">
+  <div class="menu-card">
+    <img src="https://media.istockphoto.com/id/1840572611/photo/jalapenos-toppings-pizza-with-wooden-pan-on-green-background.jpg?s=612x612&w=0&k=20&c=deS2T4CdrSxUtxk0aG0lYmJA_IQMZc0Lajz0VJ5eK_8=" alt="">
+    <h3>Creamy Chicken Tikka</h3>
+  </div>
+  <div class="menu-card">
+    <img src="https://media.istockphoto.com/id/2163598499/photo/pizza.jpg?s=612x612&w=0&k=20&c=jM40zJ5CvyhbAeoS_nolBCDa6L6jdgkO-egrqt3BtyQ=" alt="">
+    <h3>Afghani</h3>
+  </div>
+  <div class="menu-card">
+    <img src="https://media.istockphoto.com/id/1973455004/photo/bacon-ranch-chicken-crust-pizza.jpg?s=612x612&w=0&k=20&c=pdpHrzjW_roOuJzW-9Mmvq9DYvh8HPWl45qJzu0EtkM=" alt="">
+    <h3>Ranch</h3>
+  </div>
+  <div class="menu-card">
+    <img src="https://media.istockphoto.com/id/1526673894/photo/korean-mexican-pizza.jpg?s=612x612&w=0&k=20&c=-5-PxX_KM6r2T9LMPajF0RLizEKmvGKiNLerhwePdnw=" alt="">
+    <h3>Sriracha</h3>
+  </div>
+  <div class="menu-card">
+    <img src="https://media.istockphoto.com/id/2241411024/photo/a-round-pizza-with-multiple-toppings.jpg?s=612x612&w=0&k=20&c=fo5venQeQlq9GIubMGmA5O3miuazyUsMn3XCsR6fa4Q=" alt="">
+    <h3>Creamy Supreme</h3>
+  </div>
+  <div class="menu-card">
+    <img src="https://media.istockphoto.com/id/2232243760/photo/chicken-steak-pizza-with-bell-peppers-and-onions-isolated-on-wooden-cutting-board-side-view.jpg?s=612x612&w=0&k=20&c=191s5sZi4wlqO-Tb5WrG3DAcCr6UPOcAIixx_GECewc=" alt="">
+    <h3>Malai Boti</h3>
+  </div>
+</div>
+
+<!-- Classic Flavours -->
+<div class="section-heading">
+  <h2>🍕 Classic Flavours</h2>
+</div>
+<div class="menu-container">
+  <div class="menu-card">
+    <img src="https://media.istockphoto.com/id/2187833051/photo/full-frame-image-of-unrecognisable-man-holding-slice-of-small-takeaway-deep-pan-chicken-feast.jpg?s=612x612&w=0&k=20&c=9PyDJjvf5BLzIP9Am8-GJ-fwRk7vP7BeDZbUORwT4wY=" alt="">
+    <h3>Bar BQ Tikka</h3>
+  </div>
+  <div class="menu-card">
+    <img src="https://media.istockphoto.com/id/1840572562/photo/olives-and-capsicum-pizza-with-wooden-pan-on-green-background.jpg?s=612x612&w=0&k=20&c=v5BYw_OexWxEeTP1IKWs9Fdog4bDCOcRhWdcgxztq54=" alt="">
+    <h3>Chicken Fajita</h3>
+  </div>
+  <div class="menu-card">
+    <img src="https://media.istockphoto.com/id/1840572688/photo/tomatoes-and-capsicum-topping-pizza-with-wooden-pan-on-green-background.jpg?s=612x612&w=0&k=20&c=gjMSk3pGOqwOGh3ZnZvswcK0wHQjSYK3i0NxKxUIJMc=" alt="">
+    <h3>Spicy Italian</h3>
+  </div>
+  <div class="menu-card">
+    <img src="https://images.unsplash.com/photo-1732223229355-95a1433404bf?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8Q2hlZXNlJTIwcGl6emF8ZW58MHx8MHx8fDA%3D" alt="">
+    <h3>Cheese Lover</h3>
+  </div>
+  <div class="menu-card">
+    <img src="https://plus.unsplash.com/premium_photo-1672498268734-0f41e888298d?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8OXx8Q2hpY2tlbiUyMFN1cHJlbWUlMjBwaXp6YXxlbnwwfHwwfHx8MA%3D%3D" alt="">
+    <h3>Chicken Supreme</h3>
+  </div>
+</div>
+
+<!-- Appetizers -->
+<div class="section-heading">
+  <h2>🍗 Appetizers</h2>
+</div>
+<div class="menu-container">
+  <div class="menu-card">
+    <img src="https://media.istockphoto.com/id/1365453158/photo/plate-homemade-chicken-nuggets-and-sauces.jpg?s=612x612&w=0&k=20&c=kKaPGFGdoA-NUFh-rsG7kRBw34LAlQS7FNDU2irPf6s=" alt="">
+    <h3>Chicken Nuggets (6 pcs)</h3>
+    <p>Rs 350/-</p>
+  </div>
+  <div class="menu-card">
+    <img src="https://media.istockphoto.com/id/2228097034/photo/spicy-buffalo-chicken-wings-with-tangy-sauce-served-in-tray-closeup-side-view-of-gourmet.jpg?s=612x612&w=0&k=20&c=2Hf9i-YA7ja34C3AGv7XHEQ1QZ2cPwQwWZ3XS9I7_jI=" alt="">
+    <h3>Tangy Wings (6 pcs)</h3>
+    <p>Rs 350/-</p>
+  </div>
+  <div class="menu-card">
+    <img src="https://media.istockphoto.com/id/1169442070/photo/homemade-jersey-disco-french-fries.jpg?s=612x612&w=0&k=20&c=BDlR6CDtYMz1APi4RRyYDF9oU1MMbNTqeZUTmA6NoyE=" alt="">
+    <h3>Cheese Fries</h3>
+    <p>Rs 200/-</p>
+  </div>
+  <div class="menu-card">
+    <img src="https://media.istockphoto.com/id/1437828493/photo/carne-asada-french-fries-on-cardboard-plate-take-away-concept.jpg?s=612x612&w=0&k=20&c=MqlwIkXsQrACniEZE_5epi24FfIwicBQq_Iuu4TSr8k=" alt="">
+    <h3>Pizza Fries</h3>
+    <p>Rs 350/-</p>
+  </div>
+  <div class="menu-card">
+    <img src="https://media.istockphoto.com/id/1322302702/photo/french-fries-isolated-on-white-background.jpg?s=612x612&w=0&k=20&c=DZBt2PiHR3_L-Z2X29ePFIjU2MQ1fUMLarZTM1vHxa4=" alt="">
+    <h3>Plain Fries</h3>
+    <p>Rs 120/-</p>
+  </div>
+</div>
+
+<!-- Pasta -->
+<div class="section-heading">
+  <h2>🍝 Pasta</h2>
+</div>
+<div class="menu-container">
+  <div class="menu-card">
+    <img src="https://media.istockphoto.com/id/2039788884/photo/chicken-alfredo-penne-creamy-pasta-wich-parmesan-cheese-in-a-white-plate-on-a-brown-napkin.jpg?s=612x612&w=0&k=20&c=9gI7BjOOBnYpvhdjUo-NbuVSu9z5Ynoa_QbN8CiUkx0=" alt="">
+    <h3>Creamy Chicken Pasta (Full)</h3>
+    <p>Rs 550/-</p>
+  </div>
+  <div class="menu-card">
+    <img src="https://media.istockphoto.com/id/1270957163/photo/grilled-chicken-piccata-with-penne-pasta-and-fresh-artisan-bread.jpg?s=612x612&w=0&k=20&c=x8cfXymDLL2riwmURdxqmTWrJeNJECfqp16W14swCgc=" alt="">
+    <h3>Creamy Chicken Pasta (Half)</h3>
+    <p>Rs 350/-</p>
+  </div>
+</div>
+
+<!-- Lasagna Section -->
+<div class="section-heading">
+  <h2>🍝 Lasagna</h2>
+</div>
+<div class="menu-container">
+  <div class="menu-card">
+    <img src="https://media.istockphoto.com/id/1064441864/photo/homemade-rustic-lasagna-with-chicken-mushrooms-mozzarella-and-parmesan-cheese-and-bechamel.jpg?s=612x612&w=0&k=20&c=WwMXRd9LCPc3CHa0gwveXzLn_Kf03xhJ4OGVZ0wwVy0=" alt="">
+    <h3>Chicken Lasagna (Full)</h3>
+    <p>Rs 550/-</p>
+  </div>
+  <div class="menu-card">
+    <img src="https://media.istockphoto.com/id/1286917436/photo/take-out-creamy-chicken-alfredo-lasagna-with-garlic-bread.jpg?s=612x612&w=0&k=20&c=YuZ9jf6D4YKI0Ch67Rc661Z0blSD2F9XWGp9gR38v88=" alt="">
+    <h3>Chicken Lasagna (Half)</h3>
+    <p>Rs 350/-</p>
+  </div>
+</div>
+
+<!-- Sandwich -->
+<div class="section-heading">
+  <h2>🥪 Sandwich</h2>
+</div>
+<div class="menu-container">
+  <div class="menu-card">
+    <img src="https://media.istockphoto.com/id/1080196234/photo/sandwich-handmade-on-desk-at-chicken-room.jpg?s=612x612&w=0&k=20&c=7c1_mNXvxs20_sdmmcqARcf9czt_gX25k5F2nc18m5g=" alt="">
+    <h3>Stick-o-Sandwich</h3>
+    <p>Rs 400/-</p>
+  </div>
+  <div class="menu-card">
+    <img src="https://media.istockphoto.com/id/1461647383/photo/chicken-baguette-sanwich-with-vegetables.jpg?s=612x612&w=0&k=20&c=RGubWgXYp-UqcSW912HjJdpXsCCly-kbE62XZKz18EI=" alt="">
+    <h3>Mexican Sandwich</h3>
+    <p>Rs 400/-</p>
+  </div>
+</div>
+
+<!-- Kabab Stuff Pizza -->
+<div class="section-heading">
+  <h2>🍕 Kabab Stuff Pizza</h2>
+</div>
+<div class="menu-container">
+  <div class="menu-card">
+    <img src="https://media.istockphoto.com/id/1840569457/photo/white-sauce-topping-kebab-veggies-topping-pizza-with-wooden-pan-on-green-background.jpg?s=612x612&w=0&k=20&c=DeM66bsPEXfKb-TAesNEg7ND0N9SM9MGihHACSMw3mY=" alt="">
+    <h3>Large Kabab Stuff</h3>
+    <p>Rs 850/-</p>
+  </div>
+  <div class="menu-card">
+    <img src="https://media.istockphoto.com/id/1840570541/photo/kebab-veggies-topping-pizza-with-wooden-pan-on-green-background.jpg?s=612x612&w=0&k=20&c=vnrmaGcCzSVwsgOfe4gD79pfZOf2bRonruJnMWyhT70=" alt="">
+    <h3>Medium Kabab Stuff</h3>
+    <p>Rs 650/-</p>
+  </div>
+</div>
+
+<!-- Extra Topping -->
+<div class="section-heading">
+  <h2>➕ Extra Topping</h2>
+</div>
+<div class="menu-container">
+  <div class="menu-card">
+    <h3>Meat or Cheese - Small</h3>
+    <p>Rs 50/-</p>
+  </div>
+  <div class="menu-card">
+    <h3>Meat or Cheese - Regular</h3>
+    <p>Rs 100/-</p>
+  </div>
+  <div class="menu-card">
+    <h3>Meat or Cheese - Larger</h3>
+    <p>Rs 150/-</p>
+  </div>
+</div>
+
+<!-- Pizza Prices -->
+<div class="section-heading">
+  <h2>💰 Pizza Prices & Sizes</h2>
+</div>
+<div class="menu-container">
+  <div class="menu-card">
+    <h3>Small Pizza</h3>
+    <p>Rs 150/-</p>
+  </div>
+  <div class="menu-card">
+    <h3>Medium Pizza</h3>
+    <p>Rs 350/-</p>
+  </div>
+  <div class="menu-card">
+    <h3>Large Pizza</h3>
+    <p>Rs 550/-</p>
+  </div>
+  <div class="menu-card">
+    <h3>Signature Pizza</h3>
+    <p>Rs 700/-</p>
+  </div>
+</div>
+
+<!-- Footer -->
+<footer class="footer" id="contact">
+  <h3>Classic Pizza</h3>
+  <p>For Delivery -> 0317-2586152</p>
+  <p>Address: Chapter #03 Shop No E-212 Main Moinabad Street <br>
+ Timing : 05:00 PM To 03:00AM</p>
+  <div class="socials">
+    <!-- <a href="#">Facebook</a>
+    <a href="#">Instagram</a>
+    <a href="#">Twitter</a> -->
+  </div>
+  <p style="margin-top:20px;">&copy; 2026 Classic Pizza. All rights reserved.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
